@@ -1,0 +1,182 @@
+[
+  {
+    "id": "faq-01",
+    "category": "About the University",
+    "question": "What is Jain University officially called and when was it founded?",
+    "answer": "The institution is officially known as JAIN (Deemed-to-be University), promoted by the JAIN Trust. It was originally founded in 1990 as Sri Bhagawan Mahaveer Jain College, and was granted Deemed-to-be-University status in 2009.",
+    "keywords": ["jain university", "founded", "established", "history", "deemed university", "name"],
+    "verified": true,
+    "source": "jainuniversity.ac.in / Wikipedia"
+  },
+  {
+    "id": "faq-02",
+    "category": "About the University",
+    "question": "What accreditation and rankings does Jain University hold?",
+    "answer": "Jain University is accredited with an A++ grade by NAAC (CGPA of 3.71 on a four-point scale) and is ranked 62nd in India in the NIRF 2025 rankings.",
+    "keywords": ["naac", "accreditation", "nirf ranking", "grade", "recognition"],
+    "verified": true,
+    "source": "jainuniversity.ac.in"
+  },
+  {
+    "id": "faq-03",
+    "category": "About the University",
+    "question": "How many schools and departments does the university have?",
+    "answer": "The university is organized into 12 schools and 25 departments, offering approximately 71 undergraduate and 51 postgraduate programs across faculties including Commerce, Engineering & Technology, Management, Creative Arts & Design, Humanities & Social Sciences, and Sciences.",
+    "keywords": ["schools", "departments", "faculties", "programs offered", "courses offered"],
+    "verified": true,
+    "source": "Public university profile pages"
+  },
+  {
+    "id": "faq-04",
+    "category": "About the University",
+    "question": "Where is the main campus located?",
+    "answer": "The primary campus is in Jayanagar, Bengaluru, with a larger campus located in Kanakapura, on the outskirts of the city.",
+    "keywords": ["campus location", "address", "jayanagar", "kanakapura", "where is jain university"],
+    "verified": true,
+    "source": "jainuniversity.ac.in"
+  },
+  {
+    "id": "faq-05",
+    "category": "Tuition & Fees",
+    "question": "What is the approximate fee for undergraduate programs like BBA or B.Com?",
+    "answer": "Publicly reported estimates place BBA and B.Com annual fees in the range of INR 1 lakh to 2.5 lakhs per year. These are approximate figures — students should confirm exact, current fees with the admissions office.",
+    "keywords": ["bba fees", "bcom fees", "undergraduate fees", "tuition cost"],
+    "verified": true,
+    "source": "Publicly reported estimates (not official fee circular)"
+  },
+  {
+    "id": "faq-06",
+    "category": "Tuition & Fees",
+    "question": "What is the approximate fee for B.Tech?",
+    "answer": "Publicly reported estimates place B.Tech annual fees in the range of INR 1.5 lakhs to 2.25 lakhs per year. Exact figures vary by specialization and should be confirmed with the admissions office.",
+    "keywords": ["btech fees", "engineering fees", "tuition cost"],
+    "verified": true,
+    "source": "Publicly reported estimates (not official fee circular)"
+  },
+  {
+    "id": "faq-07",
+    "category": "Tuition & Fees",
+    "question": "What is the approximate fee for the MBA program?",
+    "answer": "Publicly reported estimates place the full MBA program fee in the range of INR 9 lakhs to 11 lakhs. Exact figures should be confirmed with the admissions office.",
+    "keywords": ["mba fees", "management program cost"],
+    "verified": true,
+    "source": "Publicly reported estimates (not official fee circular)"
+  },
+  {
+    "id": "faq-08",
+    "category": "Placements",
+    "question": "Does the university offer placement and internship support?",
+    "answer": "Yes. The university maintains a placement network connecting graduates with 600+ recruiters, along with internship support and career services.",
+    "keywords": ["placements", "internships", "career support", "recruiters", "jobs"],
+    "verified": true,
+    "source": "Publicly reported placement network figures"
+  },
+  {
+    "id": "faq-09",
+    "category": "Attendance Policy",
+    "question": "What is the minimum attendance required to appear for exams?",
+    "answer": "[Example/placeholder policy] A minimum of 75% attendance in each subject is typically required to be eligible for semester examinations, with exceptions considered for documented medical emergencies. This reflects a standard structure used across most Indian universities — please verify the exact figure with the university's academic office.",
+    "keywords": ["attendance", "75%", "minimum attendance", "exam eligibility"],
+    "verified": false,
+    "source": "Placeholder — represents standard Indian university norms, not confirmed Jain-specific policy"
+  },
+  {
+    "id": "faq-10",
+    "category": "Tuition & Fees",
+    "question": "When are semester fees due and is there a late payment penalty?",
+    "answer": "[Example/placeholder policy] Semester fees are typically due within the first two weeks of a term, with a late fee penalty applied daily thereafter. Please confirm the exact deadline and penalty structure with the finance office.",
+    "keywords": ["fee deadline", "tuition due date", "late fee penalty", "payment schedule"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-11",
+    "category": "Refund & Withdrawal",
+    "question": "What is the fee refund policy if a student withdraws?",
+    "answer": "[Example/placeholder policy] Refunds are typically tiered based on how early a student withdraws before or after the term start, in line with UGC refund guidelines. Please confirm exact percentages with the admissions/finance office.",
+    "keywords": ["fee refund", "course withdrawal", "cancellation refund", "tuition refund"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-12",
+    "category": "Examinations & Grading",
+    "question": "What is the process for exam revaluation or rechecking?",
+    "answer": "[Example/placeholder policy] Students can typically apply for revaluation within a set number of days after results are declared, by paying a per-subject fee at the exam office. Please confirm the exact window and fee with the examination controller's office.",
+    "keywords": ["revaluation", "rechecking", "recheck marks", "exam review"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-13",
+    "category": "Academic Grading",
+    "question": "How is CGPA calculated?",
+    "answer": "[Example/placeholder policy] Grades are commonly assigned on a 10-point scale, with CGPA calculated as the sum of (grade points × credits) divided by total credits attempted. Please confirm the university's exact grading scale with the academic office.",
+    "keywords": ["cgpa", "grading scale", "gpa calculation", "grade points"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-14",
+    "category": "Library Services",
+    "question": "What are the library timings and book borrowing limits?",
+    "answer": "[Example/placeholder policy] Libraries typically operate from around 8 AM to 10 PM on weekdays, with extended hours during exam weeks. Borrowing limits commonly range from 4-6 books depending on the program level. Please confirm exact hours and limits with the campus library.",
+    "keywords": ["library hours", "book borrowing", "library timing"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-15",
+    "category": "Hostel & Campus Life",
+    "question": "What is the hostel curfew policy?",
+    "answer": "[Example/placeholder policy] Hostel curfew times are typically set in the early evening on weekdays with a later curfew on weekends, with a sign-in/sign-out register. Please confirm exact timings with the hostel warden's office.",
+    "keywords": ["hostel curfew", "hostel rules", "hostel timing"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-16",
+    "category": "Scholarships",
+    "question": "How do I apply for a scholarship?",
+    "answer": "[Example/placeholder policy] Scholarships are typically merit-based or need-based, with applications opening at the start of each academic year through the student portal. Please confirm the exact process and eligibility with the scholarships office.",
+    "keywords": ["scholarship", "financial aid", "merit scholarship", "need-based aid"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-17",
+    "category": "Course Registration",
+    "question": "What is the process to add or drop a course?",
+    "answer": "[Example/placeholder policy] Add/drop requests are typically accepted within the first two weeks of a semester through the student portal, subject to seat availability. Please confirm the exact deadline with the academic office.",
+    "keywords": ["add course", "drop course", "course registration", "semester registration"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-18",
+    "category": "Documents",
+    "question": "How do I request a duplicate ID card or transcript?",
+    "answer": "[Example/placeholder policy] Duplicate ID cards and transcripts can typically be requested through the administrative office by submitting an application and paying a nominal fee, with processing taking about 7-10 working days. Please confirm the exact process with the admin office.",
+    "keywords": ["duplicate id card", "transcript request", "document request"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-19",
+    "category": "Leave Policy",
+    "question": "What is the process for applying for medical leave?",
+    "answer": "[Example/placeholder policy] Medical leave typically requires a written application along with a certificate from a registered medical practitioner, submitted to the department office. Please confirm the exact process with the academic office.",
+    "keywords": ["medical leave", "sick leave", "leave application"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  },
+  {
+    "id": "faq-20",
+    "category": "Admissions & Documents",
+    "question": "What documents are required during admission verification?",
+    "answer": "[Example/placeholder policy] Commonly required documents include 10th & 12th grade marksheets, transfer/migration certificate, valid government ID, passport-size photographs, and the provisional admission offer letter. Please confirm the exact checklist with the admissions office.",
+    "keywords": ["admission documents", "verification", "certificates required"],
+    "verified": false,
+    "source": "Placeholder — illustrative structure only"
+  }
+]
